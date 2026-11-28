@@ -15,10 +15,10 @@ function Practice() {
       <div
         className={`bg-black/50 backdrop-blur-lg z-99 inset-0  text-white fixed flex  flex-col text-5xl gap-4  items-center justify-center duration-500 ${!light && " translate-x-full  scale-0"}`}
       >
-        <a href="">HOME</a>
-        <a href="">ABOUT</a>
-        <a href="">SERVICE</a>
-        <a href="">CONTACT</a>
+        <a href="/">HOME</a>
+        <a href="/">ABOUT</a>
+        <a href="/">SERVICE</a>
+        <a href="/">CONTACT</a>
 
         {/* <button
         onClick={()=> setLight(false)}

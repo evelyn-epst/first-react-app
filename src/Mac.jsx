@@ -1,4 +1,4 @@
-import React, { use, useState } from "react";
+import React, { useState } from "react";
 import { IoBatteryHalf } from "react-icons/io5";
 
 function Mac() {
@@ -63,14 +63,14 @@ function Mac() {
                 className="size-12 p-1 active:scale-95"
               />
             </button>
-            <a href="#">
+            <a href="/">
               <img
                 src="message.png"
                 alt="finder"
                 className="size-12 active:scale-95"
               />
             </a>
-            <a href="#">
+            <a href="/">
               <img
                 src="contact.png"
                 alt="finder"
@@ -84,7 +84,7 @@ function Mac() {
                 className="size-12 p-0.5 active:scale-95"
               />
             </button>
-            <a href="#">
+            <a href="/">
               <img
                 src="find.png"
                 alt="finder"
@@ -98,7 +98,7 @@ function Mac() {
                 className="size-12 p-1 bg-white rounded-xl scale-82"
               />
             </button>
-            <a href="#">
+            <a href="/">
               <img
                 src="notion.png"
                 alt="finder"
@@ -117,32 +117,32 @@ function Mac() {
 
         <div className="absolute top-0 left-0 w-full px-2 py-0.5 flex justify-between items-center text-white bg-linear-to-t to-black/40">
           <div className="flex gap-4 items-center">
-            <a href="#">
+            <a href="/">
               <img src="apple.png" alt="logo" className="h-4 invert" />
             </a>
-            <a href="">Finder</a>
-            <a href="">File</a>
-            <a href="">Edit</a>
-            <a href="">View</a>
-            <a href="">Go</a>
-            <a href="">Window</a>
-            <a href="">Help</a>
+            <a href="/">Finder</a>
+            <a href="/">File</a>
+            <a href="/">Edit</a>
+            <a href="/">View</a>
+            <a href="/">Go</a>
+            <a href="/">Window</a>
+            <a href="/">Help</a>
           </div>
           <div className="flex gap-2 items-center">
-            <a href="">
+            <a href="/">
               <IoBatteryHalf className="text-2xl mx-0.5 pt-0.5T" />
             </a>
-            <a href="">
+            <a href="/">
               <img src="wifi.png" alt="siri" className="h-4 mx-1 invert" />
             </a>
-            <a href="">
+            <a href="/">
               <img src="control.png" alt="siri" className="h-4 mx-1 invert" />
             </a>
-            <a href="">
+            <a href="/">
               <img src="siri2.png" alt="siri" className="h-4 mx-1" />
             </a>
-            <a href="">Sat 14 Nov</a>
-            <a href="">8:10 PM</a>
+            <a href="/">Sat 14 Nov</a>
+            <a href="/">8:10 PM</a>
           </div>
         </div>
 

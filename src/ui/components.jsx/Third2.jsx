@@ -1,6 +1,4 @@
 import React from "react";
-import Button2 from "./Button2";
-import Button1 from "./Button1";
 import AboutUs from "./AboutUs";
 
 function Third2({ pic }) {

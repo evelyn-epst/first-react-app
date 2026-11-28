@@ -1,5 +1,4 @@
 
-import Cardfixed from "./ui/components.jsx/Cardfixed";
 import Headline from "./ui/components.jsx/Headline";
 import Fifth from "./ui/Fifth";
 import FindNovae from "./ui/FindNovae";

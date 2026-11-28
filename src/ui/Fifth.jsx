@@ -10,7 +10,7 @@ export default function Fifth() {
         </div>
         <div className="flex gap-2">
           <div className="">See our</div>
-          <a className="underline" href="">
+          <a className="underline" href="/">
             store location
           </a>
         </div>

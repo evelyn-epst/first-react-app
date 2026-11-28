@@ -1,11 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import App from './App';
 import reportWebVitals from './reportWebVitals';
 import "./output.css";
-import App2 from './App2';
-import New from './New';
-import Practice from './Practice';
 import Mac from './Mac';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));

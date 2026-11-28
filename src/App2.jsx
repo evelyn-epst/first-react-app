@@ -1,19 +1,10 @@
 import React from "react";
 import Headline from "./ui/components.jsx/Headline";
-import Buttonfixed from "./ui/components.jsx/Buttonfixed";
-import Button2 from "./ui/components.jsx/Button2";
-import Button1 from "./ui/components.jsx/Button1";
-import Hero from "./ui/components.jsx/Hero2";
-import Hero1 from "./ui/components.jsx/Hero2";
 import Second2 from "./ui/components.jsx/Second2";
 import Hero2 from "./ui/components.jsx/Hero2";
-import Third from "./ui/Third";
 import Third2 from "./ui/components.jsx/Third2";
-import { SiGooglegemini } from "react-icons/si";
 import Fourth2 from "./ui/components.jsx/Fourth2";
 import Fifth2 from "./ui/components.jsx/Fifth2";
-import { FiHeart } from "react-icons/fi";
-import Mission from "./ui/components.jsx/Mission";
 import Sixth2 from "./ui/components.jsx/Sixth2";
 import Seventh2 from "./ui/components.jsx/Seventh2";
 
