@@ -22,6 +22,12 @@ function Mac() {
               onClick={() => {
                 setFinder(!finder);
                 setSetting(false);
+                setAppstore(false);
+                setPhoto(false);
+                setSafari(false);
+                setMusic(false);
+                setVscode(false);
+                setGptapp(false);
               }}
             >
               <img
@@ -34,6 +40,12 @@ function Mac() {
               onClick={() => {
                 setSetting(!setting);
                 setFinder(false);
+                setAppstore(false);
+                setPhoto(false);
+                setSafari(false);
+                setMusic(false);
+                setVscode(false);
+                setGptapp(false);
               }}
             >
               <img
@@ -42,21 +54,48 @@ function Mac() {
                 className="size-12 p-0.5 active:scale-95"
               />
             </button>
-            <button onClick={() => setAppstore(!appstore)}>
+            <button onClick={() => {
+              setAppstore(!appstore)
+              setFinder(false);
+              setSetting(false);
+              setPhoto(false);
+              setSafari(false);
+              setMusic(false);
+              setVscode(false);
+              setGptapp(false);
+            }}>
               <img
                 src="appStore.png"
                 alt="finder"
                 className="size-12 active:scale-95"
               />
             </button>
-            <button onClick={() => setSafari(!safari)}>
+            <button onClick={() => {
+              setSafari(!safari);
+              setFinder(false);
+              setSetting(false);
+              setAppstore(false);
+              setPhoto(false);
+              setMusic(false);
+              setVscode(false);
+              setGptapp(false);
+            }}>
               <img
                 src="safari.png"
                 alt="finder"
                 className="size-12 p-1 bg-white rounded-xl scale-82 active:scale-95"
               />
             </button>
-            <button onClick={() => setMusic(!music)}>
+            <button onClick={() => {
+              setMusic(!music);
+              setFinder(false);
+              setSetting(false);
+              setAppstore(false);
+              setPhoto(false);
+              setSafari(false);
+              setVscode(false);
+              setGptapp(false);
+            }}>
               <img
                 src="music.png"
                 alt="finder"
@@ -77,7 +116,16 @@ function Mac() {
                 className="size-12 p-1 active:scale-95"
               />
             </a>
-            <button onClick={() => setPhoto(!photo)}>
+            <button onClick={() => {
+              setPhoto(!photo)
+              setFinder(false);
+              setSetting(false);
+              setAppstore(false);
+              setSafari(false);
+              setMusic(false);
+              setVscode(false);
+              setGptapp(false);
+            }}>
               <img
                 src="photos.png"
                 alt="finder"
@@ -91,7 +139,16 @@ function Mac() {
                 className="size-12 p-1 active:scale-95"
               />
             </a>
-            <button onClick={() => setVscode(!vscodeapp)}>
+            <button onClick={() => {
+              setVscode(!vscodeapp);
+              setFinder(false);
+              setSetting(false);
+              setAppstore(false);
+              setPhoto(false);
+              setSafari(false);
+              setMusic(false);
+              setGptapp(false);
+            }}>
               <img
                 src="vscode.png"
                 alt="finder"
@@ -105,7 +162,16 @@ function Mac() {
                 className="size-12 p-1 bg-white rounded-xl scale-82"
               />
             </a>
-            <button onClick={() => setGptapp (!gptapp)}>
+            <button onClick={() => {
+              setGptapp(!gptapp);
+              setFinder(false);
+              setSetting(false);
+              setAppstore(false);
+              setPhoto(false);
+              setSafari(false);
+              setMusic(false);
+              setVscode(false);
+            }}>
               <img
                 src="gpt.png"
                 alt="finder"
@@ -170,22 +236,22 @@ function Mac() {
       <img
         src="safariapp.jpg"
         alt=""
-        className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!safari && "scale-0 -translate-x-ful"}`}
+        className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!safari && "scale-0 -translate-x-full"}`}
       />
       <img
         src="musicapp.jpg"
         alt=""
-        className={` w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!music && "scale-0 -translate-x-ful"}`}
+        className={` w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!music && "scale-0 -translate-x-full"}`}
       />
       <img
         src="vscodeapp.jpg"
         alt=""
-        className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!vscodeapp && "scale-0 -translate-x-ful"}`}
+        className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!vscodeapp && "scale-0 -translate-x-full"}`}
       />
       <img
         src="gptapp.jpg"
         alt=""
-        className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!gptapp && "scale-0 -translate-x-ful"}`}
+        className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!gptapp && "scale-0 -translate-x-full"}`}
       />
 
     </>
