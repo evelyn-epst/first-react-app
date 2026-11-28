@@ -1,8 +1,15 @@
-import React, { useState } from "react";
+import React, { use, useState } from "react";
 import { IoBatteryHalf } from "react-icons/io5";
 
 function Mac() {
   const [setting, setSetting] = useState(false);
+  const [finder, setFinder] = useState(false);
+  const [appstore, setAppstore] = useState(false);
+  const [photo, setPhoto] = useState(false);
+  const [safari, setSafari] = useState(false);
+  const [music, setMusic] = useState(false);
+  const [vscodeapp, setVscode] = useState(false);
+  const [gptapp, setGptapp] = useState(false);
 
   return (
     <>
@@ -11,44 +18,86 @@ function Mac() {
 
         <div className="absolute left-0 w-full bottom-0 z-10 p-4 flex justify-center items-end">
           <div className="w-fit px-1.5 py-1 flex gap-0.5 justify-center items-center rounded-[18px] border border-white/20 bg-white/10 backdrop-blur-xs">
-            <a href="#">
-              <img src="finder.png" alt="finder" className="size-12 p-1" />
-            </a>
-            <button onClick={()=> setSetting(!setting)}>
-              <img src="setting.png" alt="finder" className="size-12 p-0.5 active:scale-95" />
+            <button
+              onClick={() => {
+                setFinder(!finder);
+                setSetting(false);
+              }}
+            >
+              <img
+                src="finder.png"
+                alt="finder"
+                className="size-12 p-1 active:scale-95"
+              />
             </button>
-            <a href="#">
-              <img src="appStore.png" alt="finder" className="size-12" />
-            </a>
-            <a href="#">
+            <button
+              onClick={() => {
+                setSetting(!setting);
+                setFinder(false);
+              }}
+            >
+              <img
+                src="setting.png"
+                alt="finder"
+                className="size-12 p-0.5 active:scale-95"
+              />
+            </button>
+            <button onClick={() => setAppstore(!appstore)}>
+              <img
+                src="appStore.png"
+                alt="finder"
+                className="size-12 active:scale-95"
+              />
+            </button>
+            <button onClick={() => setSafari(!safari)}>
               <img
                 src="safari.png"
                 alt="finder"
-                className="size-12 p-1 bg-white rounded-xl scale-82"
+                className="size-12 p-1 bg-white rounded-xl scale-82 active:scale-95"
+              />
+            </button>
+            <button onClick={() => setMusic(!music)}>
+              <img
+                src="music.png"
+                alt="finder"
+                className="size-12 p-1 active:scale-95"
+              />
+            </button>
+            <a href="#">
+              <img
+                src="message.png"
+                alt="finder"
+                className="size-12 active:scale-95"
               />
             </a>
             <a href="#">
-              <img src="music.png" alt="finder" className="size-12 p-1" />
+              <img
+                src="contact.png"
+                alt="finder"
+                className="size-12 p-1 active:scale-95"
+              />
             </a>
+            <button onClick={() => setPhoto(!photo)}>
+              <img
+                src="photos.png"
+                alt="finder"
+                className="size-12 p-0.5 active:scale-95"
+              />
+            </button>
             <a href="#">
-              <img src="message.png" alt="finder" className="size-12" />
+              <img
+                src="find.png"
+                alt="finder"
+                className="size-12 p-1 active:scale-95"
+              />
             </a>
-            <a href="#">
-              <img src="contact.png" alt="finder" className="size-12 p-1" />
-            </a>
-            <a href="#">
-              <img src="photos.png" alt="finder" className="size-12 p-0.5" />
-            </a>
-            <a href="#">
-              <img src="find.png" alt="finder" className="size-12 p-1" />
-            </a>
-            <a href="#">
+            <button onClick={() => setVscode(!vscodeapp)}>
               <img
                 src="vscode.png"
                 alt="finder"
                 className="size-12 p-1 bg-white rounded-xl scale-82"
               />
-            </a>
+            </button>
             <a href="#">
               <img
                 src="notion.png"
@@ -56,13 +105,13 @@ function Mac() {
                 className="size-12 p-1 bg-white rounded-xl scale-82"
               />
             </a>
-            <a href="#">
+            <button onClick={() => setGptapp (!gptapp)}>
               <img
                 src="gpt.png"
                 alt="finder"
                 className="size-12 p-1.5 bg-white rounded-xl scale-82"
               />
-            </a>
+            </button>
           </div>
         </div>
 
@@ -102,7 +151,43 @@ function Mac() {
           alt="app"
           className={`w-3xl absolute z-9 top-24 left-56 rounded-2xl duration-500 ease-in-out ${!setting && "scale-0 -translate-x-full"}`}
         />
+        <img
+          src="finderapp.png"
+          alt="finder"
+          className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!finder && "scale-0 -translate-x-full"}`}
+        />
+        <img
+          src="appstoreapp.jpg"
+          alt=""
+          className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!appstore && "scale-0 -translate-x-full"}`}
+        />
       </div>
+      <img
+        src="photoapp.jpg"
+        alt=""
+        className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!photo && "scale-0 -translate-x-full"}`}
+      />
+      <img
+        src="safariapp.jpg"
+        alt=""
+        className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!safari && "scale-0 -translate-x-ful"}`}
+      />
+      <img
+        src="musicapp.jpg"
+        alt=""
+        className={` w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!music && "scale-0 -translate-x-ful"}`}
+      />
+      <img
+        src="vscodeapp.jpg"
+        alt=""
+        className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!vscodeapp && "scale-0 -translate-x-ful"}`}
+      />
+      <img
+        src="gptapp.jpg"
+        alt=""
+        className={`w-5xl absolute z-9 top-16 left-32 rounded-2xl duration-500 ease-in-out ${!gptapp && "scale-0 -translate-x-ful"}`}
+      />
+
     </>
   );
 }
